@@ -27,12 +27,6 @@ export default function ServiceGrid({
                             service.target
                         )
                     }
-                    style={{
-                        height: 90,
-                        fontSize: 18,
-                        cursor: "pointer"
-                    }}
-
                 >
 
                     {service.label}

@@ -9,8 +9,10 @@
 }
 
 body {
-    padding: 0 20vw;
-    overflow-x: hidden;
+    padding: 3vw 20vw;
+    min-height: 100dvh;
+    max-height: 100dvh;
+    overflow: hidden;
     background-color: black;
     font-family: 'Inter', sans-serif !important;
 }
@@ -32,20 +34,25 @@ button, a { cursor: pointer; }
     display: flex;
     align-items: center;
     justify-content: space-evenly;
-    border-bottom: 1px solid #ccc;
+    border-bottom: 2px solid #2e303a;
     padding: 20px;
 }
 
 .sidebar-btn {
     width: 10vw;
     padding: 10px;
-    background-color: #ddddddda;
-    color: #474747;
+    background-color: #6c9e967e;
+    color: #5fbdad;
     border: none;
+    border-radius: 0.25rem;
     outline: none;
-    transition: transform 0.25s ease;
+    transition: all 0.25s ease;
 
     font-family: inherit;
+}
+
+.sidebar-btn:active {
+    border-radius: 0.65rem
 }
 
 .sidebar-btn:hover {
@@ -53,7 +60,8 @@ button, a { cursor: pointer; }
 }
 
 .sidebar-btn.active {
-    background-color: white;
+    background-color: #5fbdad;
+    color: #044b3f;
     font-style: 700;
     transform: scale(1.1);
 }
@@ -75,6 +83,14 @@ button, a { cursor: pointer; }
     width: 100%;
     justify-self: center;
     align-self: center;
+}
+
+.filedropzone-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+    width: 100%;
 }
 
 .file-tile {
@@ -135,6 +151,8 @@ button, a { cursor: pointer; }
 }
 
 .service-btn {
+    height: 90px;
+    font-size: 18px;
     border: none;
     border-radius: 5px;
     transition: transform 0.15s ease;

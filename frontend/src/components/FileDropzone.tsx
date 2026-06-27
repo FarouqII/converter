@@ -54,15 +54,7 @@ export default function FileDropzone({
       {files.length === 0 ? (
         <p>Drag files or click here</p>
       ) : (
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fill, minmax(140px, 1fr))",
-            gap: 15,
-            marginTop: 20,
-            width: '100%',
-          }}
-        >
+        <div className="filedropzone-grid">
           {files.map((file, index) => {
             const extension =
               file.name
@@ -80,7 +72,6 @@ export default function FileDropzone({
                     <span style={{fontSize: 12}}>{file.name}</span>
                   </div>
                   <button
-                    style={{cursor: "pointer"}}
                     onClick={e => {
                       e.stopPropagation();
                       setFiles(
